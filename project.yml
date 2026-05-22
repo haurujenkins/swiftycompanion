@@ -1,0 +1,36 @@
+name: SwiftyCompanion
+options:
+  bundleIdPrefix: com.student
+  deploymentTarget:
+    iOS: "16.0"
+  xcodeVersion: "15"
+configFiles:
+  Debug: .env
+  Release: .env
+targets:
+  SwiftyCompanion:
+    type: application
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources:
+      - path: SwiftyCompanion
+        excludes:
+          - "**/.DS_Store"
+    info:
+      path: SwiftyCompanion/Info.plist
+      properties:
+        CFBundleDisplayName: SwiftyCompanion
+        CFBundleVersion: "1"
+        CFBundleShortVersionString: "1.0"
+        UILaunchScreen: {}
+        NSAppTransportSecurity:
+          NSAllowsArbitraryLoads: false
+        API_CLIENT_ID: $(CLIENT_ID)
+        API_CLIENT_SECRET: $(CLIENT_SECRET)
+    settings:
+      base:
+        SWIFT_VERSION: 5.9
+        PRODUCT_BUNDLE_IDENTIFIER: com.student.swiftycompanion
+        INFOPLIST_FILE: SwiftyCompanion/Info.plist
+        CODE_SIGN_STYLE: Automatic
+        DEVELOPMENT_TEAM: $(DEVELOPMENT_TEAM)

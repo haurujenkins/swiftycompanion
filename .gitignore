@@ -1,0 +1,25 @@
+# Xcode
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+**/*.xcuserstate
+*.xcworkspace/xcshareddata/
+DerivedData/
+*.ipa
+*.dSYM.zip
+*.dSYM
+build/
+
+# Credentials - NE JAMAIS COMMITTER
+.env
+
+# Fichiers générés
+SwiftyCompanion/Info.plist
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Divers
+.DS_Store
+*.swp
+*.orig
